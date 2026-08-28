@@ -1,0 +1,47 @@
+:root {
+  --color-canvas: #141227;
+  --color-bg: #201e36;
+  --color-bg-alt: #262340;
+  --color-sidebar: #1a1830;
+  --color-surface: #2d2a4a;
+  --color-surface-alt: #363258;
+  --color-surface-inset: #221f3b;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-soft: rgba(255, 255, 255, 0.05);
+  --color-text: #f5f4fb;
+  --color-text-muted: #9895b5;
+  --color-text-faint: #6f6c8c;
+
+  --color-primary: #f7c948;
+  --color-primary-dark: #e0b02f;
+  --color-primary-soft: rgba(247, 201, 72, 0.16);
+  --color-on-primary: #26213f;
+
+  --color-accent-blue: #4fd0ff;
+  --color-accent-blue-soft: rgba(79, 208, 255, 0.16);
+  --color-accent-purple: #a78bfa;
+  --color-accent-purple-soft: rgba(167, 139, 250, 0.18);
+
+  --color-success: #3ddc97;
+  --color-success-soft: rgba(61, 220, 151, 0.16);
+  --color-danger: #ff6b81;
+  --color-danger-soft: rgba(255, 107, 129, 0.16);
+  --color-warning: #f7c948;
+  --color-warning-soft: rgba(247, 201, 72, 0.16);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 10px 30px rgba(10, 8, 25, 0.35);
+  --shadow-modal: 0 24px 70px rgba(6, 5, 18, 0.55);
+  --shadow-primary-btn: 0 6px 14px rgba(247, 201, 72, 0.14);
+
+  --sidebar-width: 248px;
+  --topbar-height: 72px;
+  --tabbar-height: 48px;
+
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+}

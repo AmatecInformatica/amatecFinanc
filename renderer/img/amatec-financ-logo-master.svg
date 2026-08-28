@@ -1,0 +1,15 @@
+<svg width="680" height="580" viewBox="0 0 680 580" xmlns="http://www.w3.org/2000/svg">
+<polygon points="340,60 368,118 255,330 200,330" fill="#1a2b4c"/>
+<polygon points="340,60 312,118 425,330 480,330" fill="#3fae2a"/>
+<polygon points="340,60 312,118 340,150 368,118" fill="#0f1c30"/>
+<path d="M270,232 L232,232 L232,262" fill="none" stroke="#4fd0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="232" cy="270" r="9" fill="#4fd0ff"/>
+<rect x="300" y="272" width="18" height="34" rx="3" fill="#f7c948"/>
+<rect x="326" y="252" width="18" height="54" rx="3" fill="#f7c948"/>
+<rect x="352" y="228" width="18" height="78" rx="3" fill="#f7c948"/>
+<path d="M450,270 L500,255" fill="none" stroke="#e0b02f" stroke-width="6" stroke-linecap="round"/>
+<circle cx="516" cy="250" r="30" fill="#f7c948" stroke="#c99a24" stroke-width="3"/>
+<text x="516" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1a2b4c">R$</text>
+<text x="340" y="440" text-anchor="middle" font-family="'Arial Black', Arial, sans-serif" font-size="72" font-weight="900" fill="#1a2b4c" letter-spacing="2">AMATEC</text>
+<text x="340" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#f7c948" letter-spacing="10">FINANC</text>
+</svg>

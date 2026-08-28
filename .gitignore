@@ -1,0 +1,6 @@
+node_modules/
+dist-instalador/
+.env
+build-resources/.env
+*.log
+scripts/shots/
